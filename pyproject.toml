@@ -1,7 +1,7 @@
 [project]
-name = "daily-twilio-sip-dial-out"
+name = "pipecat-livekit-test"
 version = "0.1.0"
-description = "Daily SIP + Twilio Dial-out example"
+description = "Pipecat + LiveKit SIP Dial-out Voice Bot"
 requires-python = ">=3.10"
 dependencies = [
     "livekit>=1.0.23",

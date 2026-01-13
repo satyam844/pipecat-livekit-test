@@ -1,4 +1,4 @@
-# LiveKit + SIP Dial-out Voice Bot
+# Pipecat + LiveKit Test Voice Bot
 
 This project demonstrates how to create a voice bot that uses LiveKit's SIP capabilities to make outbound calls to phone numbers.
 
